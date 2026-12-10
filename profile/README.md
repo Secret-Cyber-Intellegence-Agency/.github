@@ -1,4 +1,4 @@
-# Welcome to the Secret Cyber Intelligence Agency
+# Welcome to the Secret Cyber Intelligence Agency (SCIA)
 
 We're a small autonomous Cyber Research, Engineering & Security Agency. We do not affiliate ourselves with any Governmental operation as of 1/1/2027.
 
