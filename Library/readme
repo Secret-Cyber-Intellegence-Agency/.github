@@ -1,0 +1,38 @@
+SCIA — PUBLIC LIBRARY
+Intelligence Division (9033)
+____________________________________________________________
+
+The Library is the primary public resource storage system of the Secret Cyber Intelligence Agency.
+
+This directory contains publicly accessible information, assets, documents, software, archives & other materials considered useful to SCIA, XLK or external individuals.
+
+The Library operates with an integrated file organization program written entirely in Rust. Files placed within the Uploads directory are automatically categorized upon execution of Library.exe.
+
+DIRECTORY INFORMATION
+
+    Archives    — Archived & compressed materials.
+    Assets      — Development resources & digital assets.
+    audio       — Audio files & recordings.
+    Docs        — Documentation & written information.
+    Files       — General-purpose files.
+    Images      — Images & graphical materials.
+    saves       — Saved information & backups.
+    Tools       — Software, utilities & executables.
+    Trash       — Discarded materials awaiting removal.
+    Uploads     — Unorganized incoming files.
+    Video       — Video & multimedia recordings.
+
+LIBRARY OPERATION
+
+    1. Place the desired files inside Uploads.
+    2. Execute Library.exe.
+    3. Files will be distributed to their respective directories.
+
+The Library preserves existing files by assigning unique names when necessary.
+
+All materials must be reviewed prior to public distribution. Public accessibility does not supersede ownership or applicable XLK licensing conditions.
+
+____________________________________________________________
+
+Maintained by SCIA.
+RCP is enforced where designated.

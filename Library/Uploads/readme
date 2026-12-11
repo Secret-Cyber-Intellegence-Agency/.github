@@ -1,0 +1,28 @@
+SCIA — LIBRARY UPLOAD DIRECTORY
+____________________________________________________________
+
+Place all files, images, documents & other resources intended for organization within this directory.
+
+Once your files are ready, execute the following commands in your terminal:
+
+    cd "D:\Tide KCCX\Extras\.github\Library"
+    .\Library.exe
+
+Ensure your terminal is located within the Library directory before executing the program. Adjust the directory path if your local repository is stored elsewhere.
+
+The Library will automatically categorize & transfer supported files to their respective directories. Unrecognized file types will be transferred to the Files directory.
+
+IMPORTANT
+
+    - Existing files will not be overwritten.
+    - Duplicate filenames will receive a numerical suffix.
+    - Subdirectories will be skipped.
+    - This readme will remain within Uploads.
+    - Confidential or unauthorized materials must not be uploaded.
+
+Once organization is complete, review the transferred files before committing & pushing changes to the public repository.
+
+____________________________________________________________
+
+Maintained by SCIA — Intelligence Division (9033).
+RCP is enforced where designated.
